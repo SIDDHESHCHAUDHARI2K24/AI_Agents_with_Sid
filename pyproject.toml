@@ -1,0 +1,13 @@
+[project]
+name = "leland-build-an-ai-agent-with-claude"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "anthropic>=0.86.0",
+    "dotenv>=0.9.9",
+    "resend>=2.26.0",
+    "streamlit>=1.55.0",
+    "tavily-python>=0.7.23",
+]
